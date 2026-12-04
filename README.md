@@ -52,7 +52,7 @@ Welcome to my GitHub profile!
 <a href="https://www.credly.com/badges/a7fc3e36-463d-44bb-8ce2-4d0d8523782a" target="_blank"><img src="https://images.credly.com/images/7623fefd-ebbd-4d8f-a053-f41dca852d9e/image.png" width="80" height="80" alt="The Basics of Google Cloud Compute Skill Badge" title="The Basics of Google Cloud Compute Skill Badge&#10;Issued by: Google Cloud&#10;Date: Nov 24, 2026" /></a>
 
 
-*Last updated: Wednesday, December 2, 2026 at 9:17:13 PM GMT+7*
+*Last updated: Saturday, December 5, 2026 at 6:38:23 AM GMT+7*
 <!-- CREDLY-BADGES:END -->
 
 ## Programming Languages
